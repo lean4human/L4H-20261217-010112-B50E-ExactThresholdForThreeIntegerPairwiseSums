@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010112-B50E-ExactThresholdForThreeIntegerPairwiseSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "afb9f110e05d7bc11a21bcf2369ec38551a52f1e43f27c35072e7d23847fb46d",
+      "source": {
+        "revision": "252382e676c296193c842bfc0cda17137ad1908b",
+        "path": "README.md",
+        "sha256": "58e2203df736e12df31620da7466abca127f7382a119977a3cbbaeab368141e6",
+        "authors": [
+          "Wouter van Doorn"
+        ],
+        "locator": "van Doorn, arXiv:2605.00040v1, Section 4, page 3, Theorem 1.",
+        "prior_credit": "Choi, Erdős and Szemerédi introduced the excess threshold in 1975. Wouter van Doorn proved its exact value for three distinct integer witnesses in the stated range."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $N\\ge 3$, the exact threshold for pairwise sums of three distinct integers is $g_3(N)=1$.",
+          "title": "Erdős Problem 866 on the exact threshold for three integers",
+          "value": "This gives the minimum excess that forces all three sums in every qualifying subset of the interval."
+        },
+        "zh": {
+          "statement": "对每个整数 $N\\ge 3$，容纳三个互异整数全部两两和的精确阈值为 $g_3(N)=1$。",
+          "title": "埃尔德什第 866 题中三个整数的两两和的精确阈值",
+          "value": "这给出了区间内任意子集要容纳全部三个和所需的最小超额。"
+        }
+      }
+    }
+  }
 }
